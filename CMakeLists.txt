@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.16)
-project(Assessment_3_Example LANGUAGES C)
+project(mpi_matrix_convolution LANGUAGES C)
 
 # Set C standard (not C++)
 set(CMAKE_C_STANDARD 11)
@@ -9,8 +9,8 @@ set(CMAKE_C_STANDARD_REQUIRED ON)
 find_package(MPI REQUIRED)
 
 # Main executable - only include .c files, not .h files
-add_executable(a3
-        src/a3.c
+add_executable(mpi_convolution
+        src/mpi_convolution.c
         src/convolution.c
         src/matrix_utils.c
         src/matrix.c
@@ -18,8 +18,8 @@ add_executable(a3
 )
 
 # Link MPI libraries and set include directories
-target_link_libraries(a3 MPI::MPI_C m)
-target_include_directories(a3 PRIVATE src)
+target_link_libraries(mpi_convolution MPI::MPI_C m)
+target_include_directories(mpi_convolution PRIVATE src)
 
 # Utility executables (non-MPI)
 add_executable(mkRandomMatrix

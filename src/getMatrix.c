@@ -1,9 +1,6 @@
 /**
  * @file    getMatrix.c
- * @author  Ian A. Mason (original), Carl Fokstuen (220124191) (adapted)
- * @course  COSC530 - Parallel and Distributed Computing
- * @assign  Assignment 3 - Distributed Matrix Convolution
- * @date    August, 2025 (adapted from the March 1999 original)
+ * @author  Ian A. Mason (original), Carl Fokstuen (adapted)
  * @version 1.0
  *
  * @brief   Matrix display program for reading and printing matrix files.
@@ -17,7 +14,7 @@
  *
  * @see     matrix.c - A matrix library for file I/O operations
  * @see     mkRandomMatrix.c - The utility for generating test matrices
- * @see     a3.c - The main program that creates matrices to that are displayed
+ * @see     mpi_convolution.c - The main program that creates matrices to that are displayed
  */
 
 #include <stdlib.h>

@@ -1,9 +1,6 @@
 /**
  * @file    matrix_utils.c
- * @author  Carl Fokstuen (220124191)
- * @course  COSC530 - Parallel and Distributed Computing
- * @assign  Assignment 3 - Distributed Matrix Convolution
- * @date    August, 2025
+ * @author  Carl Fokstuen
  * @version 1.0
  *
  * @brief   A matrix program for distributed processing operations.
@@ -16,7 +13,7 @@
  * @note    All functions use a 0-based index, while memory allocation includes
  *          bounds checks and error handling.
  *
- * @see     a3.c - The main MPI coordination and process management
+ * @see     mpi_convolution.c - The main MPI coordination and process management
  * @see     convolution.c - A convolution filter implementation
  * @see     matrix.h - The matrix library interface definitions
  */

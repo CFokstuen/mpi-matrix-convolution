@@ -1,9 +1,6 @@
 /**
  * @file    mkRandomMatrix.c
- * @author  Ian A. Mason (original), Carl Fokstuen (220124191) (adapted)
- * @course  COSC530 — Parallel and Distributed Computing
- * @assign  Assignment 3 — Distributed Matrix Convolution
- * @date    August, 2025
+ * @author  Ian A. Mason (original), Carl Fokstuen (adapted)
  * @version 1.0
  *
  * @brief   A random matrix generator for testing the convolution algorithm.
@@ -15,7 +12,7 @@
  * @note    Uses time-based seeding for different random sequences per run.
  *
  * @see     matrix.c - The matrix library for a file I/O operation
- * @see     a3.c - Main program that processes generated matrices
+ * @see     mpi_convolution.c - Main program that processes generated matrices
  */
 
 #include <stdlib.h>

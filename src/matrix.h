@@ -1,6 +1,5 @@
 /*
  * file matrix.h
- * Basic matrix library for COSC530 */
 /* Attribution: Mason, I. a. (UNE) */
 
 

@@ -1,9 +1,6 @@
 /**
  * @file    convolution.c
- * @author  Carl Fokstuen (220124191)
- * @course  COSC530 - Parallel and Distributed Computing
- * @assign  Assignment 3 - Distributed Matrix Convolution
- * @date    August, 2025
+ * @author  Carl Fokstuen
  * @version 1.0
  *
  * @brief   Convolution filter implementation for matrix processing.
@@ -14,7 +11,7 @@
  *          neighbourhood values, with weights determined by distance from
  *          the centre cell.
  *
- * @see     a3.c - The main MPI coordination and matrix
+ * @see     mpi_convolution.c - The main MPI coordination and matrix
  * @see     matrix_utils.c - Matrix memory management utilities
  * @see     matrix.h - Matrix library interface definitions
  */

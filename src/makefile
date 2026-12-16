@@ -1,7 +1,5 @@
 # @file    makefile
-# @author  Carl Fokstuen (220124191)
-# @course  COSC530 - Parallel and Distributed Computing
-# @assign  Assignment 3 - Distributed Matrix Convolution
+# @author  Carl Fokstuen
 # @date    August, 2025
 
 CC = mpicc
@@ -10,11 +8,11 @@ LDFLAGS = -lm
 BUILDDIR = build
 
 # Source files
-SOURCES = a3.c convolution.c matrix_utils.c matrix.c
+SOURCES = mpi_convolution.c convolution.c matrix_utils.c matrix.c
 OBJECTS = $(SOURCES:%.c=$(BUILDDIR)/%.o)
 
 # Executables
-MAIN = $(BUILDDIR)/a3
+MAIN = $(BUILDDIR)/mpi_convolution
 MKMATRIX = $(BUILDDIR)/mkRandomMatrix
 GETMATRIX = $(BUILDDIR)/getMatrix
 

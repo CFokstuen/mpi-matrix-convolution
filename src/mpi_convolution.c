@@ -1,9 +1,6 @@
 /**
- * @file    a3.c
- * @author  Carl Fokstuen (220124191)
- * @course  COSC530 - Parallel and Distributed Computing
- * @assign  Assignment 3 - Distributed Matrix Convolution
- * @date    August, 2025
+ * @file    mpi_convolution.c
+ * @author  Carl Fokstuen
  * @version 1.0
  *
  * @brief   Distributed matrix convolution using Message Passing Interface.
@@ -48,7 +45,6 @@
  * @see     convolution.c - Convolution filter implementation
  * @see     matrix_utils.c - Matrix I/O and utility functions
  * @see     matrix.h - Matrix library interface
- * @see     Assignment specification for detailed requirements
  */
 
 #include <stdio.h>

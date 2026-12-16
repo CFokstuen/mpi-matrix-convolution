@@ -1,9 +1,6 @@
 /**
  * @file    matrix.c
- * @author  Ian A. Mason (original), Carl Fokstuen (220124191) (adapted)
- * @course  COSC530 - Parallel and Distributed Computing
- * @assign  Assignment 3 - Distributed Matrix Convolution
- * @date    August, 2025 (adapted from March 1999 original)
+ * @author  Ian A. Mason (original), Carl Fokstuen (adapted)
  * @version 1.0
  *
  * @brief   A basic matrix library for a file-based matrix operation.
@@ -13,7 +10,7 @@
  *          has been adapted for this task.
  *
  * @see     matrix_utils.c - High-level matrix utility functions
- * @see     a3.c - The main program using this matrix library
+ * @see     mpi_convolution.c - The main program using this matrix library
  */
 
 #include <stdio.h>
